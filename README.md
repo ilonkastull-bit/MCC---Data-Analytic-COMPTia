@@ -1,4 +1,4 @@
-# 📊 Temp project title for Capstone
+# 📊 Temp title for Capstone project
 **Author:** Ilonka Stull | **Course:** Data Analytics Foundation (CompTIA Data+) | **Status:** 🟡 In Progress
 
 ## 📑 Table of Contents

@@ -40,5 +40,3 @@
 
 ## 7. Executive Recommendations
 *(Add 3 data-backed actions in Sessions 17 to 18.)*
-
-----------------------------------------------------------------------

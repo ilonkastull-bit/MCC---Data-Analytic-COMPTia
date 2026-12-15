@@ -1,5 +1,3 @@
-=== RAW MARKDOWN (copy everything between the lines into GitHub) ===
-----------------------------------------------------------------------
 # 📊 Temp project title for Capstone
 **Author:** Ilonka Stull | **Course:** Data Analytics Foundation (CompTIA Data+) | **Status:** 🟡 In Progress
 
